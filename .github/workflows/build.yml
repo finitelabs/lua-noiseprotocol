@@ -18,12 +18,12 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Setup Lua
-        uses: leafo/gh-actions-lua@v13
+        uses: leafo/gh-actions-lua@32909a2dea0a48c433aec79e7fcd31b4cd55800f # v13.1.0
         with:
           luaVersion: '5.4'
 
       - name: Setup LuaRocks
-        uses: leafo/gh-actions-luarocks@v6
+        uses: leafo/gh-actions-luarocks@1c4a92caecc8f6850f673cbadfd57b3e555417ce # v6.1.1
         with:
           luarocksVersion: "3.13.0"
 
@@ -31,7 +31,7 @@ jobs:
         run: luarocks install luacheck
 
       - name: Install stylua
-        uses: JohnnyMorganz/stylua-action@v5
+        uses: JohnnyMorganz/stylua-action@76fd70c03e6340ceaf673366712db9b20560b402 # v5.0.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           version: v2.6.0
@@ -56,12 +56,12 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Setup Lua
-        uses: leafo/gh-actions-lua@v13
+        uses: leafo/gh-actions-lua@32909a2dea0a48c433aec79e7fcd31b4cd55800f # v13.1.0
         with:
           luaVersion: '5.4'
 
       - name: Setup LuaRocks
-        uses: leafo/gh-actions-luarocks@v6
+        uses: leafo/gh-actions-luarocks@1c4a92caecc8f6850f673cbadfd57b3e555417ce # v6.1.1
         with:
           luarocksVersion: "3.13.0"
 
@@ -116,12 +116,12 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Setup Lua
-        uses: leafo/gh-actions-lua@v13
+        uses: leafo/gh-actions-lua@32909a2dea0a48c433aec79e7fcd31b4cd55800f # v13.1.0
         with:
           luaVersion: ${{ matrix.lua-version }}
 
       - name: Setup LuaRocks
-        uses: leafo/gh-actions-luarocks@v6
+        uses: leafo/gh-actions-luarocks@1c4a92caecc8f6850f673cbadfd57b3e555417ce # v6.1.1
         with:
           luarocksVersion: "3.13.0"
 
